@@ -9,5 +9,21 @@ or False otherwise.
 """
 
 
-def walnut_party(walnuts, is_weekend):
-    pass
+def walnut_party(walnuts: int, is_weekend: bool) -> bool:
+    if is_weekend:
+        if walnuts >= 40:
+            return True
+    else:
+        if 40 <= walnuts <= 60:
+            return True
+
+    return False
+
+
+def main() -> None:
+    result = walnut_party(40, True)
+    print(result)
+
+
+if __name__ == '__main__':
+    main()
