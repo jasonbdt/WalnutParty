@@ -20,6 +20,10 @@ def walnut_party(walnuts: int, is_weekend: bool) -> bool:
     return False
 
 
+def first_substr(word: str, char: str) -> str | None:
+    pass
+
+
 def main() -> None:
     result = walnut_party(40, True)
     print(result)
