@@ -21,7 +21,16 @@ def walnut_party(walnuts: int, is_weekend: bool) -> bool:
 
 
 def first_substr(word: str, char: str) -> str | None:
-    pass
+    if isinstance(word, str) and isinstance(char, str):
+        start_index = word.find(char)
+        if start_index > -1:
+            word_length = len(word)
+            end_index = start_index + 3
+
+            if end_index <= word_length:
+                return word[start_index:end_index]
+
+    return None
 
 
 def main() -> None:
